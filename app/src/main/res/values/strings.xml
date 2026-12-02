@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DLNA Radio</string>
+    <string name="no_device">No device connected</string>
+    <string name="btn_search">Search</string>
+    <string name="btn_disconnect">Disconnect</string>
+    <string name="btn_add">+ Add station</string>
+    <string name="btn_resume">Resume</string>
+    <string name="btn_pause">Pause</string>
+    <string name="btn_stop">Stop</string>
+    <string name="status_idle">Idle</string>
+    <string name="hint_list">Tap a station to play it on the DLNA speaker; long-press a station to delete it</string>
+</resources>

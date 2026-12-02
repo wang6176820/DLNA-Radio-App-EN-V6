@@ -1,0 +1,40 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.dlnaradio.app'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "com.dlnaradio.app.en"
+        minSdk 24
+        targetSdk 33
+        versionCode 5
+        versionName "1.4.0-en"
+    }
+
+    buildTypes {
+        debug {
+            minifyEnabled false
+        }
+        release {
+            minifyEnabled true
+            shrinkResources true
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+dependencies {
+    implementation 'androidx.core:core:1.12.0'
+    implementation 'com.squareup.okhttp3:okhttp:4.12.0'
+    implementation 'com.google.android.exoplayer:exoplayer-core:2.19.1'
+    // BUGFIX(v1.4): HLS support. Without this artifact every .m3u8 preset fails.
+    implementation 'com.google.android.exoplayer:exoplayer-hls:2.19.1'
+}
